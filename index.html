@@ -1,0 +1,355 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduFlow Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="radio" name="page" id="page-dashboard" hidden checked>
+  <input type="radio" name="page" id="page-calendar" hidden>
+  <input type="radio" name="page" id="page-assignments" hidden>
+  <input type="radio" name="page" id="page-library" hidden>
+  <input type="radio" name="page" id="page-analytics" hidden>
+  <input type="radio" name="page" id="page-settings" hidden>
+  <input type="radio" name="page" id="page-create" hidden>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">🎓</div>
+        <div>
+          <p>EduFlow</p>
+          <span>Everything in one place</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <label class="nav-item" for="page-dashboard">
+          <span class="nav-icon">🏠</span>
+          <span>Dashboard</span>
+        </label>
+        <label class="nav-item" for="page-calendar">
+          <span class="nav-icon">📅</span>
+          <span>Calendar</span>
+        </label>
+        <label class="nav-item" for="page-assignments">
+          <span class="nav-icon">📝</span>
+          <span>Assignments</span>
+        </label>
+        <label class="nav-item" for="page-library">
+          <span class="nav-icon">📚</span>
+          <span>Library</span>
+        </label>
+        <label class="nav-item" for="page-analytics">
+          <span class="nav-icon">📊</span>
+          <span>Analytics</span>
+        </label>
+        <label class="nav-item" for="page-settings">
+          <span class="nav-icon">⚙️</span>
+          <span>Settings</span>
+        </label>
+      </nav>
+
+      <div class="sidebar-footer">
+        <label class="action-btn" for="page-library">Launch Course</label>
+        <a class="logout" href="#logout">🚪 Log out</a>
+      </div>
+    </aside>
+
+    <div class="main-panel">
+      <header class="topbar">
+        <div class="search-wrap">
+          <input type="search" placeholder="Search classes, tasks, resources..." aria-label="Search dashboard">
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" title="Notifications">🔔<span class="badge">4</span></button>
+          <button class="icon-btn" title="Messages">💬<span class="badge">3</span></button>
+          <div class="profile-chip">
+            <img src="https://via.placeholder.com/40" alt="User avatar">
+            <div>
+              <strong>Vineeta Sagar</strong>
+              <span>Lead Student</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="page page-dashboard">
+          <div class="hero-panel">
+            <div>
+              <p class="eyebrow">Central control</p>
+              <h1>Learning Management</h1>
+              <p class="hero-copy">Manage courses, assignments, library resources, analytics, and goals from a production-ready workspace.</p>
+              <div class="hero-actions">
+                <label class="primary-btn" for="page-create">Create new plan</label>
+                <label class="secondary-btn" for="page-dashboard">Refresh insights</label>
+              </div>
+              <p class="plan-status">Your plan workflow runs without JavaScript using CSS-state navigation.</p>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-block">
+                <span>7</span>
+                <p>Active courses</p>
+              </div>
+              <div class="metric-block">
+                <span>18</span>
+                <p>Tasks due</p>
+              </div>
+              <div class="metric-block">
+                <span>4.9</span>
+                <p>Avg. rating</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card blue">
+              <div class="metric-top">
+                <p>Total lessons</p>
+                <span>45</span>
+              </div>
+              <p class="metric-value">12 upcoming</p>
+            </article>
+            <article class="metric-card violet">
+              <div class="metric-top">
+                <p>Live sessions</p>
+                <span>3</span>
+              </div>
+              <p class="metric-value">Today at 2:00 PM</p>
+            </article>
+            <article class="metric-card pink">
+              <div class="metric-top">
+                <p>Projects</p>
+                <span>6</span>
+              </div>
+              <p class="metric-value">2 due this week</p>
+            </article>
+            <article class="metric-card mint">
+              <div class="metric-top">
+                <p>Focus score</p>
+                <span>92%</span>
+              </div>
+              <p class="metric-value">Strong performance</p>
+            </article>
+          </div>
+
+          <div class="panel-grid">
+            <div class="panel schedule-panel">
+              <div class="panel-header">
+                <h2>Today's Schedule</h2>
+                <label class="ghost-btn" for="page-calendar">Full calendar</label>
+              </div>
+              <div class="schedule-list">
+                <div class="schedule-item">
+                  <div>
+                    <strong>Ergonomics</strong>
+                    <span>11:00 - 12:00</span>
+                  </div>
+                  <span class="pill orange">In progress</span>
+                </div>
+                <div class="schedule-item">
+                  <div>
+                    <strong>Research Methodologies</strong>
+                    <span>13:15 - 15:00</span>
+                  </div>
+                  <span class="pill purple">Upcoming</span>
+                </div>
+                <div class="schedule-item">
+                  <div>
+                    <strong>Portfolio Review</strong>
+                    <span>16:00 - 17:30</span>
+                  </div>
+                  <span class="pill mint">Booked</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel tasks-panel">
+              <div class="panel-header">
+                <h2>Focus Tasks</h2>
+                <label class="ghost-btn" for="page-assignments">See all</label>
+              </div>
+              <ul class="task-list">
+                <li><label><input type="checkbox"> Finalize UX research notes</label></li>
+                <li><label><input type="checkbox"> Submit week 4 assignment</label></li>
+                <li><label><input type="checkbox"> Review lecture recordings</label></li>
+                <li><label><input type="checkbox"> Draft career mentorship email</label></li>
+              </ul>
+            </div>
+
+            <div class="panel analytics-panel">
+              <div class="panel-header">
+                <h2>Performance</h2>
+                <label class="ghost-btn" for="page-analytics">Insights</label>
+              </div>
+              <div class="analytics-chart">
+                <div class="chart-bar"><span style="height:78%"></span><small>Mon</small></div>
+                <div class="chart-bar"><span style="height:92%"></span><small>Tue</small></div>
+                <div class="chart-bar"><span style="height:64%"></span><small>Wed</small></div>
+                <div class="chart-bar"><span style="height:85%"></span><small>Thu</small></div>
+                <div class="chart-bar"><span style="height:98%"></span><small>Fri</small></div>
+              </div>
+            </div>
+
+            <div class="panel messages-panel">
+              <div class="panel-header">
+                <h2>Quick Notes</h2>
+                <label class="ghost-btn" for="page-library">Open inbox</label>
+              </div>
+              <div class="message-card">
+                <strong>Mentor request</strong>
+                <p>Review your project draft before the 6 PM demo.</p>
+              </div>
+              <div class="message-card">
+                <strong>Course update</strong>
+                <p>New tutorial added to the Design Systems library.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page page-calendar">
+          <div class="page-hero">
+            <h2>Academic Calendar</h2>
+            <p>Review weekly classes, seminars, and event planning in one place.</p>
+          </div>
+          <div class="calendar-grid">
+            <article class="calendar-card">
+              <h3>October 10</h3>
+              <p>Ergonomics lecture</p>
+              <span>11:00 - 12:00</span>
+            </article>
+            <article class="calendar-card">
+              <h3>October 11</h3>
+              <p>Research workshop</p>
+              <span>13:15 - 15:00</span>
+            </article>
+            <article class="calendar-card">
+              <h3>October 12</h3>
+              <p>Project review</p>
+              <span>16:00 - 17:30</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="page page-assignments">
+          <div class="page-hero">
+            <h2>Assignments Hub</h2>
+            <p>Track every submission, deadline, and grading status without JavaScript.</p>
+          </div>
+          <div class="assignment-grid">
+            <article class="assignment-card">
+              <h3>UX Research Report</h3>
+              <p>Due: Oct 14</p>
+              <span>In review</span>
+            </article>
+            <article class="assignment-card">
+              <h3>Portfolio Page</h3>
+              <p>Due: Oct 17</p>
+              <span>Drafting</span>
+            </article>
+            <article class="assignment-card">
+              <h3>Mentorship Email</h3>
+              <p>Due: Oct 13</p>
+              <span>Ready to send</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="page page-library">
+          <div class="page-hero">
+            <h2>Study Library</h2>
+            <p>Open tutorials, project resources, and course recordings in a real-world layout.</p>
+          </div>
+          <div class="library-grid">
+            <article class="resource-card">
+              <h3>Design Systems</h3>
+              <p>Video + notes</p>
+            </article>
+            <article class="resource-card">
+              <h3>Portfolio Tips</h3>
+              <p>Guide + checklist</p>
+            </article>
+            <article class="resource-card">
+              <h3>Career Toolkit</h3>
+              <p>Templates + advice</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="page page-analytics">
+          <div class="page-hero">
+            <h2>Analytics Center</h2>
+            <p>Monitor scores, focus, and learning progress with a dashboard-style overview.</p>
+          </div>
+          <div class="analytics-summary">
+            <div>
+              <strong>92%</strong>
+              <p>Focus score</p>
+            </div>
+            <div>
+              <strong>18</strong>
+              <p>Tasks completed</p>
+            </div>
+            <div>
+              <strong>4.9</strong>
+              <p>Average rating</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="page page-settings">
+          <div class="page-hero">
+            <h2>Settings</h2>
+            <p>Customize the dashboard, notifications, and workspace style.</p>
+          </div>
+          <div class="settings-grid">
+            <div class="setting-card">
+              <h3>Notifications</h3>
+              <p>Enabled for reminders and updates.</p>
+            </div>
+            <div class="setting-card">
+              <h3>Profile</h3>
+              <p>Vineeta Sagar — Lead Student</p>
+            </div>
+            <div class="setting-card">
+              <h3>Display</h3>
+              <p>Theme control is available in the header.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="page page-create">
+          <div class="page-hero">
+            <h2>Create new plan</h2>
+            <p>Build a learning plan using the form below. This works without JavaScript.</p>
+          </div>
+          <form class="plan-form" action="#" method="post">
+            <label>
+              Plan title
+              <input type="text" placeholder="New course plan">
+            </label>
+            <label>
+              Target date
+              <input type="date" value="2026-10-15">
+            </label>
+            <label>
+              Notes
+              <textarea placeholder="Add tasks, milestones, and goals"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="primary-btn">Save plan</button>
+              <label class="secondary-btn" for="page-dashboard">Back to dashboard</label>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
